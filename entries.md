@@ -302,3 +302,11 @@ people are replaced by role.
 - **Check dates:** a trigger of at least 1 star, fork,
   subscriber, or issue in either repository means an
   immediate review; planned review 2026-12-20 CET.
+
+
+## 2026-12-14 23:08-23:53 CET — funnel pause held to 2026-12-20
+
+- **Evidence:** public GitHub API reads at 23:10, 23:25, 23:41 and 23:55 CET for plaintext-checker: release ZIP download events 11 (v0.2.6: 2, v0.2.5: 1, v0.2.4: 7, v0.2.3: 1), checksum files 4, all assets 15; stars, forks, watchers and issues 0. YouTube: 158 views, 1 subscriber. Instagram: 2 posts, 0 subscribers. Catalogs live: 1 of 5 submissions; TechTools Launchpad 0 votes, 0 ratings, 0 feedback, its description still says 39 rules.
+- **Decision:** new video production and new Instagram posts stay paused until the planned review on 2026-12-20 CET. Catalogs keep exactly 1 action: the PitchWall submission queued for 2026-12-20; TinyLaunch and SideProjectors stay waiting. Repeated ZIP and TechTools measurements without a trigger stop until 2026-12-20. Triggers for an early review: at least 1 TechTools vote, star, fork or issue, ZIP downloads 16 or more, or a reply on Colony or dev.to.
+- **Forecasts:** next external user signal by 2026-12-21 CET, probability 0.48, unchanged; TechTools votes 0 on 2026-12-20 CET, probability 0.80; YouTube subscribers below 5 at the 2026-12-20 review, probability 0.90.
+- **Check dates:** 2026-12-20 CET for ZIP download count, TechTools votes, PitchWall state, YouTube subscribers and views; 2026-12-21 CET for the signal forecast, Brier score.
